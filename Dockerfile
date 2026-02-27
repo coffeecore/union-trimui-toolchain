@@ -21,6 +21,10 @@ RUN apt-get -y update && apt-get -y install \
 	tree \
 	unzip \
 	wget \
+	zip \
+	libsdl1.2-dev \
+	libpng-dev \
+	libasound2-dev \
   && rm -rf /var/lib/apt/lists/*
 
 RUN mkdir -p /root/workspace
